@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Todo API
 
 An in-memory REST API for managing todos, built with Express and Bun.
@@ -37,3 +38,6 @@ Create or replace a todo with JSON:
 ```
 
 Data is stored in memory and is reset whenever the server restarts.
+=======
+# Todo-API
+>>>>>>> ed832d6ae981bca50768e978c1916a3a9edbbae3
